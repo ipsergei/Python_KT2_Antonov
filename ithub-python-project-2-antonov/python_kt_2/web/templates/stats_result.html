@@ -1,0 +1,55 @@
+{% extends "_layout.html" %}
+
+{% block content %}
+    <h1 class="badge badge-error">Символы</h1>
+    <table class="table table-zebra">
+        <tr>
+            <th>Название</th>
+            <th>Количество</th>
+            <th>Процент</th>
+        </tr>
+        <tr>
+            <td>Буквы</td>
+            <td>{{ symbols.alphas.quantity }}</td>
+            <td>{{ symbols.alphas.percent }}</td>
+        </tr>
+        <tr>
+            <td>Цифры</td>
+            <td>{{ symbols.digits.quantity }}</td>
+            <td>{{ symbols.digits.percent }}</td>
+        </tr>
+        <tr>
+            <td>Пробелы</td>
+            <td>{{ symbols.spaces.quantity }}</td>
+            <td>{{ symbols.spaces.percent }}</td>
+        </tr>
+        <tr>
+            <td>Знаки препинания</td>
+            <td>{{ symbols.punctuation.quantity }}</td>
+            <td>{{ symbols.punctuation.percent }}</td>
+        </tr>
+    </table>
+
+    <h1 class="badge badge-error">Токены</h1>
+
+    <table class="table table-zebra">
+        <tr>
+            <th>Название</th>
+            <th>Количество</th>
+        </tr>
+        <tr>
+            <td>Параграфы</td>
+            <td>{{ tokens.paragraphs }}</td>
+        </tr>
+        <tr>
+            <td>Предложения</td>
+            <td>{{ tokens.sentences }}</td>
+        </tr>
+        <tr>
+            <td>Слова</td>
+            <td>{{ tokens.words }}</td>
+        </tr>
+    </table>
+
+    <a href="/stats" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl mt-4">Назад</a>
+{% endblock %}

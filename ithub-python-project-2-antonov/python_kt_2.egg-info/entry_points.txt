@@ -1,0 +1,2 @@
+[console_scripts]
+web = python_kt_2.web:main

@@ -1,0 +1,17 @@
+{% extends "_layout.html" %}
+{% block content %}
+    <h1 class="badge badge-error">Загрузка файла</h1>
+
+    <form action="/top" method="post" enctype="multipart/form-data">
+        <input type="file" class="file-input file-input-error mt-4" name="text" accept=".txt" required>
+        <button type="submit" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl mt-4">Отправить</button>
+        <h1 class="badge badge-warning mt-4">Нормализации нет</h1>
+    </form>
+
+<a href="/" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl mt-4">Назад</a>
+
+{% if error %}
+    <p>{{ error }}</p>
+{% endif %}
+
+{% endblock %}

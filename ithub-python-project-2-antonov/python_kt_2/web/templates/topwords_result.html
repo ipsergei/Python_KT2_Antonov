@@ -1,0 +1,20 @@
+{% extends "_layout.html" %}
+{% block content %}
+<h1 class="badge badge-error">Топ-слова</h1>
+
+<table class="table table-zebra">
+    <tr>
+        <th>Слово</th>
+        <th>Количество</th>
+    </tr>
+
+    {% for word, count in result %}
+    <tr>
+        <td>{{ word }}</td>
+        <td>{{ count }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<a href="/top" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl mt-4">Назад</a>
+{% endblock %}

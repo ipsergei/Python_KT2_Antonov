@@ -1,0 +1,22 @@
+{% extends "_layout.html" %}
+
+{% block content %}
+    <h1 class="badge badge-error mb-4">Загрузка файла</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" class="file-input file-input-error" name="text" accept=".txt" required>
+        <input type="checkbox" checked="checked" class="checkbox checkbox-error" name="pos">
+        <button type="submit" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl">Отправить</button>
+        <h1 class="badge badge-warning">Части речи не учитываются</h1>
+    </form>
+
+    <a href="/" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl mt-4">Назад</a>
+
+    {% if error %}
+        <p>{{ error }}</p>
+    {% endif %}
+
+    {% if result %}
+        <pre>{{ result }}</pre>
+    {% endif %}
+{% endblock %}
